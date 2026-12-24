@@ -7,7 +7,7 @@ I'm a journalist, scholar and writer, and I follow stories across the Black Atla
 
 I've reported from a dozen countries, from Port of Spain to Santiago, including three years based in Dakar covering West Africa and the Sahel. My work has appeared in *The Guardian*, Al Jazeera, *Middle East Eye*, *Jacobin*, *Tribune*, *The Daily Telegraph*, *Vice* and on BBC Radio 4. I trained as an investigative journalist at Channel 4.
 
-I'm also a PhD candidate in Literatures in English at Cornell University, where I'm writing about the global afterlives of the Grenadian Revolution. My book *Becoming Kwame Ture* (Chimurenga, 2020) follows Stokely Carmichael to Guinea and traces his transformation into Kwame Ture. My academic writing has appeared in *Small Axe*, *American Communist History* and *Interviewing the Caribbean*.
+I'm also a PhD candidate in Literatures in English at Cornell University, where I'm writing about the global afterlives of the Grenadian Revolution. My book *Becoming Kwame Ture* (Chimurenga, 2020) follows Stokely Carmichael to Guinea and traces his transformation into Kwame Ture.
 
 ## Selected work
 
