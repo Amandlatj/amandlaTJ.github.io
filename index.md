@@ -3,11 +3,14 @@ layout: portfolio
 ---
 # Amandla Thomas-Johnson
 
-I'm a journalist, scholar and writer, and I follow stories across the Black Atlantic and beyond, wherever empire, race, global Blackness and Islam meet.
-
-I've reported from a dozen countries, from Port of Spain to Santiago, including three years based in Dakar covering West Africa and the Sahel. My work has appeared in *The Guardian*, Al Jazeera, *Middle East Eye*, *Jacobin*, *Tribune*, *The Daily Telegraph*, *Vice* and on BBC Radio 4. I trained as an investigative journalist at Channel 4.
-
-I'm also a PhD candidate in Literatures in English at Cornell University, where I'm writing about the global afterlives of the Grenadian Revolution. My book *Becoming Kwame Ture* (Chimurenga, 2020) follows Stokely Carmichael to Guinea and traces his transformation into Kwame Ture. My academic writing has appeared in *Small Axe*, *American Communist History* and *Interviewing the Caribbean*.
+<div class="bio">
+  <figure class="portrait">
+    <img src="{{ '/assets/images/amandla-portrait.webp' | relative_url }}" alt="Amandla Thomas-Johnson" width="1365" height="2048">
+  </figure>
+  <p>I'm a journalist, scholar and writer, and I follow stories across the Black Atlantic and beyond, wherever empire, race, global Blackness and Islam meet.</p>
+  <p>I've reported from a dozen countries, from Port of Spain to Santiago, including three years based in Dakar covering West Africa and the Sahel. My work has appeared in <em>The Guardian</em>, Al Jazeera, <em>Middle East Eye</em>, <em>Jacobin</em>, <em>Tribune</em>, <em>The Daily Telegraph</em>, <em>Vice</em> and on BBC Radio 4. I trained as an investigative journalist at Channel 4.</p>
+  <p>I'm also a PhD candidate in Literatures in English at Cornell University, where I'm writing about the global afterlives of the Grenadian Revolution. My book <em>Becoming Kwame Ture</em> (Chimurenga, 2020) follows Stokely Carmichael to Guinea and traces his transformation into Kwame Ture. My academic writing has appeared in <em>Small Axe</em>, <em>American Communist History</em> and <em>Interviewing the Caribbean</em>.</p>
+</div>
 
 ## Selected work
 
