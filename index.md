@@ -1,36 +1,49 @@
 # Amandla Thomas-Johnson
 
-Amandla Thomas-Johnson is a journalist and PhD candidate at Cornell University working on empire, race, global Blackness, and Islam. He has reported across West Africa, Europe, the Caribbean, and South America, with work appearing in The Guardian, Al Jazeera, Middle East Eye, The Daily Telegraph, Vice, and BBC Radio 4.
+I'm a journalist, scholar and writer, and I follow stories across the Black Atlantic and beyond, wherever empire, race, global Blackness and Islam meet.
 
-His academic writing has appeared in Small Axe and Interviewing the Caribbean. He is the author of Becoming Kwame Ture (Chimurenga, 2020), a study of the African years of the activist formerly known as Stokely Carmichael.
+I've reported from a dozen countries, from Port of Spain to Santiago, including three years based in Dakar covering West Africa and the Sahel. My work has appeared in *The Guardian*, Al Jazeera, *Middle East Eye*, *Jacobin*, *Tribune*, *The Daily Telegraph*, *Vice* and on BBC Radio 4. I trained as an investigative journalist at Channel 4.
 
+I'm also a PhD candidate in Literatures in English at Cornell University, where I'm writing about the global afterlives of the Grenadian Revolution. My book *Becoming Kwame Ture* (Chimurenga, 2020) follows Stokely Carmichael to Guinea and traces his transformation into Kwame Ture. My academic writing has appeared in *Small Axe*, *American Communist History* and *Interviewing the Caribbean*.
 
-## Selected Reporting, Essays, and Investigations
+## Selected work
 
-- A [column](https://www.theguardian.com/commentisfree/2025/oct/05/palestinian-foreigners-protests-campus-ai-ice-trump-us-migrant) on being targeted by immigration enforcement as a foreign, Black, pro-Palestinian activist for the Guardian.
+### 2026
 
-- An [essay](https://smallaxe.net/sxsalon/discussions/union-island-after-beryl) on the aftermath of Hurricane Beryl on Union Island, my ancestral island in Saint Vincent and the Grenadines for Small Axe (SX Salon).
+- [**France's African Shadow**](https://tribunemag.co.uk/2026/10/coup-belt), *Tribune*. On France's long, unfinished retreat from the Sahel.
+- [**Google Broke Its Promise to Me. Now ICE Has My Data**](https://www.eff.org/deeplinks/2026/04/google-broke-its-promise-me-now-ice-has-my-data), Electronic Frontier Foundation. How a tech giant handed my data to immigration enforcement.
 
-- An [essay](https://www.theguardian.com/commentisfree/2022/jan/10/black-british-ivy-league-university-london-accent) on race, accent, belonging, and shifting meanings of Black British identity within elite academia, grounded in experience at an Ivy League university in the United States and United Kingdom for the Guardian.
+### 2025
 
-- A [feature](https://www.aljazeera.com/features/2020/10/8/rewrite-the-english-department-lessons-in-radical-decolonisation) on radical decolonisation in literary studies, engaging the intellectual project of Ngũgĩ wa Thiong’o and its implications for global academic institutions for Al Jazeera.
+- [**I Had to Flee the US**](https://www.theguardian.com/commentisfree/2025/oct/05/palestinian-foreigners-protests-campus-ai-ice-trump-us-migrant), *The Guardian*. As a foreign, Black, pro-Palestinian activist, I ticked every box on ICE's list.
+- [**Return to Almadies**](https://www.criticalmuslim.io/return-to-almadies/), *Critical Muslim*. Going back to Dakar's westernmost edge, and to the self I left there.
 
-- A [reported](https://www.aljazeera.com/news/2019/10/13/chiles-indigenous-groups-decry-discrimination-on-columbus-day) piece on Indigenous resistance, racism, and contested Columbus Day commemorations in Chile, focusing on how Indigenous groups challenge discrimination and exclusion for Al Jazeera.
+### 2024
 
-- A [reported](https://www.aljazeera.com/news/2019/1/8/gambia-reconciliation-process-to-look-into-former-leaders-abuses) piece on transitional justice in The Gambia, examining how the country’s reconciliation process seeks to address abuses committed under former president Yahya Jammeh for Al Jazeera.
+- [**Union Island after Beryl**](https://smallaxe.net/sxsalon/discussions/union-island-after-beryl), *Small Axe* (*sx salon*). Returning to my ancestral island after the hurricane, and what a lost family archive says about empire and climate.
 
-- A cultural [report](https://www.aljazeera.com/features/2018/12/5/museum-of-black-civilisations-aims-to-decolonise-knowledge) on Senegal’s Museum of Black Civilisations, analysing the politics of decolonising knowledge and heritage in a postcolonial context for Al Jazeera.
+### 2022
 
-- A long-form [investigation](https://www.middleeasteye.net/big-story/caribbean-caliphate-trail-trinidadians-fighting-islamic-state) tracing Trinidadian foreign-fighter routes to ISIS and the social worlds that produced them, situating militancy within local histories in Trinidad and the Caribbean and transnational conflict zones in Syria and Iraq for Middle East Eye.
+- [**Being Black and British Means Something Else Now I'm at an Ivy League University**](https://www.theguardian.com/commentisfree/2022/jan/10/black-british-ivy-league-university-london-accent), *The Guardian*. What my London accent revealed about race and belonging in America.
 
-- An [investigation](https://www.middleeasteye.net/news/sorted-mi5-how-uk-government-sent-british-libyans-fight-gaddafi) into how the UK security state facilitated British-Libyans travelling to fight Muammar Gaddafi, exposing covert state practices linking the United Kingdom and Libya for Middle East Eye.
+### 2020
 
-- An accountability [report](https://www.aljazeera.com/author/amandla_thomas_johnson_180926192326582) on civilian harm and demands for justice following a French air strike in Mali, foregrounding local testimony and calls for truth for Al Jazeera.
+- [**Rewrite the English Department**](https://www.aljazeera.com/features/2020/10/8/rewrite-the-english-department-lessons-in-radical-decolonisation), Al Jazeera. Ngũgĩ wa Thiong'o and the unfinished project of decolonising literature, from Nairobi to the Ivy League.
+- [**Why Bill Clinton Attacked Stokely Carmichael**](https://jacobin.com/2020/08/bill-clinton-kwame-ture), *Jacobin*. What a eulogy for John Lewis revealed about who gets remembered and how.
+- [**It's Time for Britain to Think Seriously about Reparations for Slavery**](https://www.theguardian.com/commentisfree/2020/jun/10/its-time-for-britain-to-think-seriously-about-reparations-for-slavery), *The Guardian*. From Bristol to the Caribbean, the debt that Britain still owes.
 
+### 2019
 
+- [**Crossing the River**](https://www.middleeasteye.net/big-story/mauritania-senegal-river-refugees), *Middle East Eye*. Black Mauritanians still haunted by their mass expulsion to Senegal.
+- [**Chile's Indigenous Groups Decry Discrimination on Columbus Day**](https://www.aljazeera.com/news/2019/10/13/chiles-indigenous-groups-decry-discrimination-on-columbus-day), Al Jazeera. Indigenous communities push back against racism and a contested commemoration.
+- [**"I'm Being Punished"**](https://www.middleeasteye.net/big-story/guantanamo-bay-prison-torture-us-mohamedou-salahi), *Middle East Eye*. Mohamedou Salahi, Guantanamo's "most tortured detainee", on being denied a passport after 14 years without charge.
+- [**The Gambia Confronts Its Past**](https://www.aljazeera.com/news/2019/1/8/gambia-reconciliation-process-to-look-into-former-leaders-abuses), Al Jazeera. A nation reckons with two decades of dictatorship under Yahya Jammeh.
 
+### 2018
 
+- [**A Museum for Black Civilisations**](https://www.aljazeera.com/features/2018/12/5/museum-of-black-civilisations-aims-to-decolonise-knowledge), Al Jazeera. Dakar's bold attempt to decolonise heritage.
 
+### Earlier
 
-## About
-Amandla Thomas-Johnson is a writer and Cornell University PhD candidate working on empire, race, and power. His essays and reporting have appeared in The Guardian, Al Jazeera, Middle East Eye, and The Daily Telegraph, with a focus on Africa, the Caribbean, and Europe.
+- [**Sorted by MI5**](https://www.middleeasteye.net/news/sorted-mi5-how-uk-government-sent-british-libyans-fight-gaddafi), *Middle East Eye*. How the British security state waved British-Libyans off to fight Gaddafi.
+- [**The Caribbean Caliphate**](https://www.middleeasteye.net/big-story/caribbean-caliphate-trail-trinidadians-fighting-islamic-state), *Middle East Eye*. On the trail of the Trinidadians who went to fight for ISIS, and the island worlds that made them.
