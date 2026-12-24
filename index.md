@@ -1,5 +1,10 @@
 ---
 layout: portfolio
+image:
+  path: /assets/images/facebook-share-card.jpg
+  width: 1200
+  height: 630
+  alt: "Amandla Thomas-Johnson — journalist, scholar and writer. Writing across the Black Atlantic and beyond."
 ---
 # Amandla Thomas-Johnson
 
