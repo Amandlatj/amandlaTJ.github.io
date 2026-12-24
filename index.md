@@ -46,7 +46,7 @@ layout: portfolio
     <li>
       <a class="work-title" href="https://mid-theory.com/2025/02/05/poked-in-the-eye/">Poked in the Eye</a>
       <span class="work-publication">Mid-Theory Collective</span>
-      <p>On the university as a marketplace, institutional power and the politics of solidarity with Palestine.</p>
+      <p>Cornell suspended students who protested arms companies at a campus career fair. Drawing on Sylvia Wynter, I ask what that tells us about the corporate university and whose knowledge it serves.</p>
     </li>
   </ul>
 </section>
@@ -55,9 +55,9 @@ layout: portfolio
   <h3 id="year-2023">2023</h3>
   <ul class="work-list">
     <li>
-      <a class="work-title" href="https://smallaxe.net/sxsalon/discussions/remembering-race-today-and-history-radical-publishing-britain">Remembering Race Today and a History of Radical Publishing in Britain</a>
+      <a class="work-title" href="https://smallaxe.net/sxsalon/discussions/remembering-race-today-and-history-radical-publishing-britain">Remembering <em>Race Today</em> and a History of Radical Publishing in Britain</a>
       <span class="work-publication">Small Axe (sx salon)</span>
-      <p>On Black radical publishing and the intellectual and political worlds of the Race Today Collective.</p>
+      <p>On the Brixton collective that fused radical journalism with Black Power, feminism and anticolonial struggle, and what it can still teach anti-racist politics in Britain.</p>
     </li>
   </ul>
 </section>
