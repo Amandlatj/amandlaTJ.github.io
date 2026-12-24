@@ -1,3 +1,6 @@
+---
+layout: portfolio
+---
 # Amandla Thomas-Johnson
 
 I'm a journalist, scholar and writer, and I follow stories across the Black Atlantic and beyond, wherever empire, race, global Blackness and Islam meet.
@@ -8,42 +11,130 @@ I'm also a PhD candidate in Literatures in English at Cornell University, where 
 
 ## Selected work
 
-### 2026
+<section class="work-year" aria-labelledby="year-2026">
+  <h3 id="year-2026">2026</h3>
+  <ul class="work-list">
+    <li>
+      <a class="work-title" href="https://tribunemag.co.uk/2026/10/coup-belt">France's African Shadow</a>
+      <span class="work-publication">Tribune</span>
+      <p>On France's long, unfinished retreat from the Sahel.</p>
+    </li>
+    <li>
+      <a class="work-title" href="https://www.eff.org/deeplinks/2026/04/google-broke-its-promise-me-now-ice-has-my-data">Google Broke Its Promise to Me. Now ICE Has My Data</a>
+      <span class="work-publication">Electronic Frontier Foundation</span>
+      <p>How a tech giant handed my data to immigration enforcement.</p>
+    </li>
+  </ul>
+</section>
 
-- [**France's African Shadow**](https://tribunemag.co.uk/2026/10/coup-belt), *Tribune*. On France's long, unfinished retreat from the Sahel.
-- [**Google Broke Its Promise to Me. Now ICE Has My Data**](https://www.eff.org/deeplinks/2026/04/google-broke-its-promise-me-now-ice-has-my-data), Electronic Frontier Foundation. How a tech giant handed my data to immigration enforcement.
+<section class="work-year" aria-labelledby="year-2025">
+  <h3 id="year-2025">2025</h3>
+  <ul class="work-list">
+    <li>
+      <a class="work-title" href="https://www.theguardian.com/commentisfree/2025/oct/05/palestinian-foreigners-protests-campus-ai-ice-trump-us-migrant">I Had to Flee the US</a>
+      <span class="work-publication">The Guardian</span>
+      <p>As a foreign, Black, pro-Palestinian activist, I ticked every box on ICE's list.</p>
+    </li>
+  </ul>
+</section>
 
-### 2025
+<section class="work-year" aria-labelledby="year-2024">
+  <h3 id="year-2024">2024</h3>
+  <ul class="work-list">
+    <li>
+      <a class="work-title" href="https://smallaxe.net/sxsalon/discussions/union-island-after-beryl">Union Island after Beryl</a>
+      <span class="work-publication">Small Axe (sx salon)</span>
+      <p>Returning to my ancestral island after the hurricane, and what a lost family archive says about empire and climate.</p>
+    </li>
+  </ul>
+</section>
 
-- [**I Had to Flee the US**](https://www.theguardian.com/commentisfree/2025/oct/05/palestinian-foreigners-protests-campus-ai-ice-trump-us-migrant), *The Guardian*. As a foreign, Black, pro-Palestinian activist, I ticked every box on ICE's list.
-- [**Return to Almadies**](https://www.criticalmuslim.io/return-to-almadies/), *Critical Muslim*. Going back to Dakar's westernmost edge, and to the self I left there.
+<section class="work-year" aria-labelledby="year-2022">
+  <h3 id="year-2022">2022</h3>
+  <ul class="work-list">
+    <li>
+      <a class="work-title" href="https://www.theguardian.com/commentisfree/2022/jan/10/black-british-ivy-league-university-london-accent">Being Black and British Means Something Else Now I'm at an Ivy League University</a>
+      <span class="work-publication">The Guardian</span>
+      <p>What my London accent revealed about race and belonging in America.</p>
+    </li>
+  </ul>
+</section>
 
-### 2024
+<section class="work-year" aria-labelledby="year-2020">
+  <h3 id="year-2020">2020</h3>
+  <ul class="work-list">
+    <li>
+      <a class="work-title" href="https://www.aljazeera.com/features/2020/10/8/rewrite-the-english-department-lessons-in-radical-decolonisation">Rewrite the English Department</a>
+      <span class="work-publication">Al Jazeera</span>
+      <p>Ngũgĩ wa Thiong'o and the unfinished project of decolonising literature, from Nairobi to the Ivy League.</p>
+    </li>
+    <li>
+      <a class="work-title" href="https://jacobin.com/2020/08/bill-clinton-kwame-ture">Why Bill Clinton Attacked Stokely Carmichael</a>
+      <span class="work-publication">Jacobin</span>
+      <p>What a eulogy for John Lewis revealed about who gets remembered and how.</p>
+    </li>
+    <li>
+      <a class="work-title" href="https://www.theguardian.com/commentisfree/2020/jun/10/its-time-for-britain-to-think-seriously-about-reparations-for-slavery">It's Time for Britain to Think Seriously about Reparations for Slavery</a>
+      <span class="work-publication">The Guardian</span>
+      <p>From Bristol to the Caribbean, the debt that Britain still owes.</p>
+    </li>
+    <li>
+      <a class="work-title" href="https://www.criticalmuslim.io/return-to-almadies/">Return to Almadies</a>
+      <span class="work-publication">Critical Muslim</span>
+      <p>Going back to Dakar's westernmost edge, and to the self I left there.</p>
+    </li>
+  </ul>
+</section>
 
-- [**Union Island after Beryl**](https://smallaxe.net/sxsalon/discussions/union-island-after-beryl), *Small Axe* (*sx salon*). Returning to my ancestral island after the hurricane, and what a lost family archive says about empire and climate.
+<section class="work-year" aria-labelledby="year-2019">
+  <h3 id="year-2019">2019</h3>
+  <ul class="work-list">
+    <li>
+      <a class="work-title" href="https://www.middleeasteye.net/big-story/mauritania-senegal-river-refugees">Crossing the River</a>
+      <span class="work-publication">Middle East Eye</span>
+      <p>Black Mauritanians still haunted by their mass expulsion to Senegal.</p>
+    </li>
+    <li>
+      <a class="work-title" href="https://www.aljazeera.com/news/2019/10/13/chiles-indigenous-groups-decry-discrimination-on-columbus-day">Chile's Indigenous Groups Decry Discrimination on Columbus Day</a>
+      <span class="work-publication">Al Jazeera</span>
+      <p>Indigenous communities push back against racism and a contested commemoration.</p>
+    </li>
+    <li>
+      <a class="work-title" href="https://www.middleeasteye.net/big-story/guantanamo-bay-prison-torture-us-mohamedou-salahi">&quot;I'm Being Punished&quot;</a>
+      <span class="work-publication">Middle East Eye</span>
+      <p>Mohamedou Salahi, Guantanamo's &quot;most tortured detainee&quot;, on being denied a passport after 14 years without charge.</p>
+    </li>
+    <li>
+      <a class="work-title" href="https://www.aljazeera.com/news/2019/1/8/gambia-reconciliation-process-to-look-into-former-leaders-abuses">The Gambia Confronts Its Past</a>
+      <span class="work-publication">Al Jazeera</span>
+      <p>A nation reckons with two decades of dictatorship under Yahya Jammeh.</p>
+    </li>
+  </ul>
+</section>
 
-### 2022
+<section class="work-year" aria-labelledby="year-2018">
+  <h3 id="year-2018">2018</h3>
+  <ul class="work-list">
+    <li>
+      <a class="work-title" href="https://www.aljazeera.com/features/2018/12/5/museum-of-black-civilisations-aims-to-decolonise-knowledge">A Museum for Black Civilisations</a>
+      <span class="work-publication">Al Jazeera</span>
+      <p>Dakar's bold attempt to decolonise heritage.</p>
+    </li>
+  </ul>
+</section>
 
-- [**Being Black and British Means Something Else Now I'm at an Ivy League University**](https://www.theguardian.com/commentisfree/2022/jan/10/black-british-ivy-league-university-london-accent), *The Guardian*. What my London accent revealed about race and belonging in America.
-
-### 2020
-
-- [**Rewrite the English Department**](https://www.aljazeera.com/features/2020/10/8/rewrite-the-english-department-lessons-in-radical-decolonisation), Al Jazeera. Ngũgĩ wa Thiong'o and the unfinished project of decolonising literature, from Nairobi to the Ivy League.
-- [**Why Bill Clinton Attacked Stokely Carmichael**](https://jacobin.com/2020/08/bill-clinton-kwame-ture), *Jacobin*. What a eulogy for John Lewis revealed about who gets remembered and how.
-- [**It's Time for Britain to Think Seriously about Reparations for Slavery**](https://www.theguardian.com/commentisfree/2020/jun/10/its-time-for-britain-to-think-seriously-about-reparations-for-slavery), *The Guardian*. From Bristol to the Caribbean, the debt that Britain still owes.
-
-### 2019
-
-- [**Crossing the River**](https://www.middleeasteye.net/big-story/mauritania-senegal-river-refugees), *Middle East Eye*. Black Mauritanians still haunted by their mass expulsion to Senegal.
-- [**Chile's Indigenous Groups Decry Discrimination on Columbus Day**](https://www.aljazeera.com/news/2019/10/13/chiles-indigenous-groups-decry-discrimination-on-columbus-day), Al Jazeera. Indigenous communities push back against racism and a contested commemoration.
-- [**"I'm Being Punished"**](https://www.middleeasteye.net/big-story/guantanamo-bay-prison-torture-us-mohamedou-salahi), *Middle East Eye*. Mohamedou Salahi, Guantanamo's "most tortured detainee", on being denied a passport after 14 years without charge.
-- [**The Gambia Confronts Its Past**](https://www.aljazeera.com/news/2019/1/8/gambia-reconciliation-process-to-look-into-former-leaders-abuses), Al Jazeera. A nation reckons with two decades of dictatorship under Yahya Jammeh.
-
-### 2018
-
-- [**A Museum for Black Civilisations**](https://www.aljazeera.com/features/2018/12/5/museum-of-black-civilisations-aims-to-decolonise-knowledge), Al Jazeera. Dakar's bold attempt to decolonise heritage.
-
-### Earlier
-
-- [**Sorted by MI5**](https://www.middleeasteye.net/news/sorted-mi5-how-uk-government-sent-british-libyans-fight-gaddafi), *Middle East Eye*. How the British security state waved British-Libyans off to fight Gaddafi.
-- [**The Caribbean Caliphate**](https://www.middleeasteye.net/big-story/caribbean-caliphate-trail-trinidadians-fighting-islamic-state), *Middle East Eye*. On the trail of the Trinidadians who went to fight for ISIS, and the island worlds that made them.
+<section class="work-year" aria-labelledby="year-earlier">
+  <h3 id="year-earlier">Earlier</h3>
+  <ul class="work-list">
+    <li>
+      <a class="work-title" href="https://www.middleeasteye.net/news/sorted-mi5-how-uk-government-sent-british-libyans-fight-gaddafi">Sorted by MI5</a>
+      <span class="work-publication">Middle East Eye</span>
+      <p>How the British security state waved British-Libyans off to fight Gaddafi.</p>
+    </li>
+    <li>
+      <a class="work-title" href="https://www.middleeasteye.net/big-story/caribbean-caliphate-trail-trinidadians-fighting-islamic-state">The Caribbean Caliphate</a>
+      <span class="work-publication">Middle East Eye</span>
+      <p>On the trail of the Trinidadians who went to fight for ISIS, and the island worlds that made them.</p>
+    </li>
+  </ul>
+</section>
