@@ -87,6 +87,11 @@ image:
   <h3 id="year-2020">2020</h3>
   <ul class="work-list">
     <li>
+      <a class="work-title" href="https://www.telegraph.co.uk/news/2020/10/23/african-migrants-driven-take-1000m-boat-journey-canary-islands/">African Migrants' Journey to the Canary Islands</a>
+      <span class="work-publication">The Daily Telegraph</span>
+      <p>What drives African migrants to risk the perilous Atlantic crossing to the Canary Islands.</p>
+    </li>
+    <li>
       <a class="work-title" href="https://www.aljazeera.com/features/2020/10/8/rewrite-the-english-department-lessons-in-radical-decolonisation">Rewrite the English Department</a>
       <span class="work-publication">Al Jazeera</span>
       <p>Ngũgĩ wa Thiong'o and the unfinished project of decolonising literature, from Nairobi to the Ivy League.</p>
