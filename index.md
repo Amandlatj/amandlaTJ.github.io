@@ -23,6 +23,11 @@ image:
   <h3 id="year-2026">2026</h3>
   <ul class="work-list">
     <li>
+      <a class="work-title" href="https://www.middleeasteye.net/news/fergie-chambers-released-spain-us-admits-court-translation-errors">Fergie Chambers Released in Spain as US Admits Court Translation Errors</a>
+      <span class="work-publication">Middle East Eye</span>
+      <p>Following the legal battle of an American pro-Palestinian activist facing extradition from Spain to the United States.</p>
+    </li>
+    <li>
       <a class="work-title" href="https://tribunemag.co.uk/2026/10/coup-belt">France's African Shadow</a>
       <span class="work-publication">Tribune</span>
       <p>On France's long, unfinished retreat from the Sahel.</p>
