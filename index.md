@@ -150,7 +150,7 @@ image:
       <p>How the British security state waved British-Libyans off to fight Gaddafi.</p>
     </li>
     <li>
-      <a class="work-title" href="https://www.middleeasteye.net/big-story/caribbean-caliphate-trail-trinidadians-fighting-islamic-state">The Caribbean Caliphate</a>
+      <a class="work-title" href="https://www.middleeasteye.net/big-story/caribbean-caliphate-trail-trinidadians-fighting-islamic-state">Caribbean to Caliphate</a>
       <span class="work-publication">Middle East Eye</span>
       <p>On the trail of the Trinidadians who went to fight for ISIS, and the island worlds that made them.</p>
     </li>
